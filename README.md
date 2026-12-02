@@ -1,5 +1,4 @@
-[Ko-fi](https://ko-fi.com/zeiddiez) [zeiddiez.com](https://zeiddiez.com/) · [LinkedIn](https://www.linkedin.com/in/zeid-diez/)
-
+#Me
 
 Years of experience in software engineering, QA and SDET, with a project management and business analysis background before that. I plan, build, and find where software breaks. I'm good at talking to developers and getting things done. English and Spanish, originally Miami, now Seattle Metro. Efficiency over pretense.
 
