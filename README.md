@@ -7,7 +7,7 @@ Years of experience in software engineering, QA and SDET, with a project managem
 
 ## Work
 
-Right now I'm a QA / Software Engineer at TopNotchQA, fully remote. I build and maintain Cypress end-to-end tests, Python tools for testing workflows, and JavaScript test environments, and I help clients move to automated E2E so regressions get caught before deploy. I review systems for gaps in coverage, reliability, and security, and I use AI when it solves a specific problem. I also maintain our dedicated servers, handle the other sysadmin work, and program various applications we use internally.
+Right now I'm a QA / Software Engineer at TopNotchQA, fully remote. I build and maintain Cypress end-to-end tests, Python tools for testing workflows, and JavaScript test environments, and I help clients move to automated E2E so regressions get caught before deploy. I review systems for gaps in coverage, reliability, and security, and I use AI for templating and workflow automation, while carefully reviewing output before using it. I also maintain various servers, handle the other sysadmin work, and program various applications we use internally.
 
 ## Projects
 
